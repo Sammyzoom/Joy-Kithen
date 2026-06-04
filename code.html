@@ -1,0 +1,334 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<titleJoy's kitchen | Rooted in Hospitality </title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Literata:wght@600;700&amp;family=Sora:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=literata:wght@100..900&amp;family=sora:wght@100..900&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#ebe0e0",
+                    "inverse-surface": "#352f2f",
+                    "on-primary": "#ffffff",
+                    "inverse-on-surface": "#faeeee",
+                    "on-secondary": "#ffffff",
+                    "surface-container": "#f7ebeb",
+                    "outline": "#906f6a",
+                    "on-primary-fixed-variant": "#930000",
+                    "tertiary-fixed": "#ffdbca",
+                    "savory-red": "#E63928",
+                    "on-surface-variant": "#5c403b",
+                    "secondary-fixed-dim": "#ffb4a8",
+                    "surface-container-high": "#f1e5e5",
+                    "tertiary-fixed-dim": "#ffb690",
+                    "inverse-primary": "#ffb4a8",
+                    "on-secondary-fixed-variant": "#7e2a20",
+                    "surface": "#fff8f7",
+                    "error": "#ba1a1a",
+                    "error-container": "#ffdad6",
+                    "primary": "#b8130a",
+                    "charcoal-text": "#222222",
+                    "secondary-container": "#fd8b7a",
+                    "on-surface": "#201a1b",
+                    "secondary": "#9d4135",
+                    "surface-bright": "#fff8f7",
+                    "tertiary": "#994100",
+                    "surface-dim": "#e3d7d7",
+                    "tertiary-container": "#c05400",
+                    "on-secondary-container": "#742319",
+                    "on-background": "#201a1b",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#410000",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#ebe0e0",
+                    "primary-fixed-dim": "#ffb4a8",
+                    "cream-base": "#FEF2F2",
+                    "deep-earth": "#590F08",
+                    "background": "#fff8f7",
+                    "secondary-fixed": "#ffdad4",
+                    "on-tertiary-container": "#fffbff",
+                    "surface-tint": "#bb170d",
+                    "on-primary-fixed": "#410000",
+                    "on-tertiary-fixed-variant": "#783200",
+                    "on-tertiary-fixed": "#341100",
+                    "on-primary-container": "#fffbff",
+                    "surface-container-low": "#fdf1f1",
+                    "primary-container": "#dc3222",
+                    "outline-variant": "#e5bdb7",
+                    "primary-fixed": "#ffdad4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px",
+                    "margin-desktop": "40px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "caption": ["sora"],
+                    "label-md": ["sora"],
+                    "headline-md": ["literata"],
+                    "headline-sm": ["literata"],
+                    "display-lg": ["literata"],
+                    "body-md": ["sora"],
+                    "body-lg": ["sora"],
+                    "display-lg-mobile": ["literata"]
+            },
+            "fontSize": {
+                    "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "42px", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #FEF2F2; /* Cream Base */
+            color: #201A1B;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-shadow-sm {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- TopNavBar -->
+<header class="bg-surface dark:bg-surface-dim border-b border-outline-variant w-full sticky top-0 z-50 shadow-sm">
+<div class="max-w-container-max mx-auto px-margin-desktop flex items-center justify-between h-20">
+<a class="font-headline-md text-headline-md text-savory-red font-bold" href="#">Joy's Kitchen</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-savory-red font-bold border-b-2 border-savory-red pb-1 font-headline-sm text-headline-sm" href="#">Home</a>
+<a class="text-on-surface-variant font-label-md hover:text-savory-red transition-colors duration-200" href="#">Menu</a>
+<a class="text-on-surface-variant font-label-md hover:text-savory-red transition-colors duration-200" href="#">Our Story</a>
+<a class="text-on-surface-variant font-label-md hover:text-savory-red transition-colors duration-200" href="#">Locations</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex items-center gap-2 bg-savory-red text-on-primary px-6 py-2 rounded-full font-label-md transition-transform active:scale-95 shadow-md">
+<span class="">Order Now</span>
+</button>
+<button class="md:hidden text-savory-red">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[70vh] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img  src="interior2.jpg" alt="joy's Kitchen Warm Interior" class="w-full h-full object-cover" loading="lazy">/>
+<div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-transparent"></div>
+</div>
+<div class="container max-w-container-max mx-auto px-margin-desktop relative z-10">
+<div class="max-w-2xl text-white">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-6 leading-tight drop-shadow-lg">A Legacy of Flavor, Rooted in Home.</h1>
+<p class="font-body-lg text-body-lg mb-8 text-white/90 max-w-lg">Experience the warmth of traditional culinary heritage served with modern hospitality since 1983.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-savory-red text-on-primary px-8 py-4 rounded-lg font-label-md hover:bg-primary-container transition-all flex items-center gap-2 group shadow-xl">
+                            Order Now
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-lg font-label-md hover:bg-white/20 transition-all">
+                            Find a Location
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Favorites (Bento Style) -->
+<section class="py-24 bg-cream-base">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+<div>
+<span class="text-savory-red font-label-md tracking-widest uppercase">Chef's Selection</span>
+<h2 class="font-headline-md text-headline-md mt-2">Our Favorites</h2>
+</div>
+<a class="text-deep-earth font-label-md underline underline-offset-8 hover:text-savory-red transition-colors" href="#">View Full Menu</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 grid-rows-2 gap-gutter h-auto md:h-[600px]">
+<!-- Large Feature Card -->
+<div class="md:col-span-8 md:row-span-2 group relative overflow-hidden rounded-xl bg-white shadow-sm hover:-translate-y-1 transition-all duration-300">
+<img  src="heritage jollof.jpeg" alt=" Joy's Kitchen Jollof Rice Special" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy"/>/>
+<div class="absolute top-6 left-6 z-20">
+<div class="bg-tertiary-container text-on-tertiary px-4 py-2 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-label-md">Signature Special</span>
+</div>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex flex-col justify-end p-8 text-white">
+<h3 class="font-headline-md text-headline-md mb-2">Heritage Jollof Rice</h3>
+<p class="font-body-md text-white/80 max-w-md">Our world-famous long-grain parboiled rice, cooked in a rich, spicy tomato base with secret heritage spices.</p>
+<div class="mt-4 flex items-center gap-4">
+<span class="font-headline-sm text-headline-sm text-primary-fixed">₦4,500</span>
+<button class="bg-savory-red text-white p-2 rounded-full hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Side Card 1 -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-white shadow-sm hover:-translate-y-1 transition-all duration-300">
+<img src="veggie rice.webp" alt="Veggie Rice Mix" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-sm text-headline-sm">Gourmet Fried Rice</h4>
+<span class="text-deep-earth font-bold">₦3,200</span>
+</div>
+<p class="font-body-md text-on-surface-variant line-clamp-2">Lightly tossed with garden fresh vegetables and aromatic herbs.</p>
+</div>
+</div>
+<!-- Side Card 2 -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-xl bg-white shadow-sm hover:-translate-y-1 transition-all duration-300">
+<img src="seafood rice.webp" alt="Seafood Rice Platter" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110">
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-headline-sm text-headline-sm">Shrimp Delight</h4>
+<span class="text-deep-earth font-bold">₦5,800</span>
+</div>
+<p class="font-body-md text-on-surface-variant line-clamp-2">Succulent ocean shrimp sautéed with bell peppers and basmati.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Freshly Baked Section -->
+<section class="py-24 bg-surface-container relative overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="flex-1 order-2 lg:order-1">
+<div class="relative group">
+<div class="absolute -inset-4 bg-savory-red/10 rounded-2xl blur-xl transition-all group-hover:bg-savory-red/20"></div>
+<img alt="Freshly Baked Goodies" class="relative z-10 w-full rounded-2xl shadow-2xl transition-transform duration-500 group-hover:scale-[1.02]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGdFUtgtsBLcKyDkXJOqaZ7uV7-ZEw9EPLvNmarRTNUapa6WCwJCqnJEAJ9aKTG43mb8-OWVP2gs_yzMaNxBgZd7QWFXzjgExLYcdNQoge2mg4AGI8iUB374aKhnZRGsNUNkKBbudPmVb52tTlTrCdV5nsO2BGEC6kEMcUuh-gQnPctMLeVhncjdtku5fd3fMxJsBYKZadVTEq7wx5-qu1W87iEK8nJCf_A6YBFkeeYflJERznQ8l1fy9xlcvp83EkiBYocqLJ1LZh">
+<!-- Chef Recommendation Badge -->
+<div class="absolute -top-6 -right-6 z-20 w-32 h-32 bg-savory-red text-white rounded-full flex items-center justify-center p-4 text-center border-4 border-white shadow-xl rotate-12 group-hover:rotate-0 transition-transform">
+<span class="font-label-md leading-tight">Chef's Choice!</span>
+</div>
+</div>
+</div>
+<div class="flex-1 order-1 lg:order-2">
+<span class="text-savory-red font-label-md tracking-widest uppercase">Steam-Fresh Daily</span>
+<h2 class="font-display-lg text-headline-md md:text-display-lg mt-4 mb-6">A Legacy of Flavor</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 leading-relaxed">From our kitchen to your table, we craft every dish with the same love and tradition that has defined  Joy's Kitchen for decades. Our signature recipes use only the finest ingredients to bring you the authentic taste of home.</p>
+<ul class="space-y-4 mb-10"><li class="flex items-center gap-4 font-body-md"><span class="material-symbols-outlined text-savory-red">check_circle</span>Authentic family recipes</li><li class="flex items-center gap-4 font-body-md"><span class="material-symbols-outlined text-savory-red">check_circle</span>Freshly sourced ingredients</li><li class="flex items-center gap-4 font-body-md"><span class="material-symbols-outlined text-savory-red">check_circle</span>No artificial preservatives</li></ul>
+<button class="bg-deep-earth text-white px-10 py-4 rounded-lg font-label-md hover:bg-on-surface transition-all shadow-lg">View Full Menu</button>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-20">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="relative rounded-[2rem] p-12 md:p-20 overflow-hidden min-h-[400px] flex items-center">
+<div class="absolute inset-0 z-0">
+<img alt="Ready for a Taste of Home" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACGrARSNQZZw8GwGHPJwqKxur6ArMnK9l8gPFD3KSD-0iN4UilwFeYZpicy7R-5askb0wlS4-lZnue4Cnb6tnFGUHAw7d1POEdgzzSRYDkQ8K4pwdr2lgQI2a-zTp-ZgVxHpajTmJQAfewS9XMPmlooZtQg7UMv7dlfeORo6xE2J_PzykGxsZvAjzdbgxTI-Puwr2TNDjthE2jx5xV6rG66411LKof89hUwVuk1ViRhrUdOai1u1oIF0GK8zslt0BsA2VzavkIEBSF">
+<div class="absolute inset-0 bg-black/60"></div>
+</div>
+<!-- Texture Overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none z-10" style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
+<div class="relative z-20 text-center max-w-3xl mx-auto w-full">
+<h2 class="font-display-lg text-headline-md md:text-display-lg text-white mb-6">Ready for a Taste of Home?</h2>
+<p class="font-body-lg text-white/90 mb-10">Whether you're dining in, picking up, or wanting delivery, we're ready to serve you the hospitality you deserve.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-6">
+<button class="bg-white text-savory-red px-10 py-5 rounded-full font-label-md hover:scale-105 transition-transform shadow-xl">
+                                Order Delivery Now
+                            </button>
+<button class="bg-deep-earth text-white px-10 py-5 rounded-full font-label-md hover:scale-105 transition-transform shadow-xl border border-white/20">
+                                Find Nearest Branch
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-inverse-surface w-full py-12">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1">
+<a class="font-headline-sm text-headline-sm text-deep-earth" href="#">Joy's Kitchen</a>
+<p class="mt-4 font-body-md text-on-surface-variant">Bringing the warmth of home-cooked goodness to every plate since 1983. Rooted in Hospitality.</p>
+</div>
+<div>
+<h5 class="font-label-md text-deep-earth mb-4">Explore</h5>
+<ul class="space-y-2">
+<li class=""><a class="font-body-md text-on-surface-variant hover:text-deep-earth underline underline-offset-4 transition-all" href="#">Menu</a></li>
+<li class=""><a class="font-body-md text-on-surface-variant hover:text-deep-earth underline underline-offset-4 transition-all" href="#">Locations</a></li>
+<li class=""><a class="font-body-md text-on-surface-variant hover:text-deep-earth underline underline-offset-4 transition-all" href="#">Catering</a></li>
+<li class=""><a class="font-body-md text-on-surface-variant hover:text-deep-earth underline underline-offset-4 transition-all" href="#">Franchise</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-deep-earth mb-4">Quick Links</h5>
+<ul class="space-y-2">
+<li class=""><a class="font-body-md text-on-surface-variant hover:text-deep-earth underline underline-offset-4 transition-all" href="#">Privacy Policy</a></li>
+<li class=""><a class="font-body-md text-on-surface-variant hover:text-deep-earth underline underline-offset-4 transition-all" href="#">Terms of Service</a></li>
+<li class=""><a class="font-body-md text-on-surface-variant hover:text-deep-earth underline underline-offset-4 transition-all" href="#">Careers</a></li>
+<li class=""><a class="font-body-md text-on-surface-variant hover:text-deep-earth underline underline-offset-4 transition-all" href="#">Sustainability</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-md text-deep-earth mb-4">Connect</h5>
+<div class="flex gap-4 mb-6">
+<a class="w-10 h-10 rounded-full bg-deep-earth text-white flex items-center justify-center hover:bg-savory-red transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">social_leaderboard</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-deep-earth text-white flex items-center justify-center hover:bg-savory-red transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</a>
+</div>
+<p class="font-caption text-caption text-on-surface-variant">
+                    © 2026 Joy's Kitchen. Rooted in Hospitality.
+                </p>
+</div>
+</div>
+</footer>
+<script>
+        // Subtle interaction for buttons
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('mousedown', () => {
+                button.classList.add('scale-95');
+            });
+            button.addEventListener('mouseup', () => {
+                button.classList.remove('scale-95');
+            });
+            button.addEventListener('mouseleave', () => {
+                button.classList.remove('scale-95');
+            });
+        });
+
+        // Sticky Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+    </script>
+
+
+</body></html>
